@@ -3,7 +3,7 @@
 
 ### Importing from Apple Mail mbox format - Notes/Script by @obar : Thanks!
 
-Apple Mail's export is in a different format than expected by this plugin. An experimental script to restructure an Apple Mail export, [applembox2sbd.py](utility-scripts/applembox2sbd.py), is available in the utility-scripts folder of this repository.
+Apple Mail's export is in a different format than expected by this plugin. An experimental script to restructure an Apple Mail export, [applembox2sbd.py](/utility-scripts/applembox2sbd.py), is available in the utility-scripts folder of this repository.
 
 First, use the ``Export`` function within Apple Mail to export selected folders to a directory.
 
